@@ -1,0 +1,41 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    padding: 5% 10;
+    font-size: 2rem;
+    font-family: "Roboto" sans-serif;
+}
+
+ol {
+    text-align: center;
+    list-style-type:lower-alpha;
+    list-style-position: inside;
+    color:rgba(199, 177, 95, 0.963);
+    
+}
+ul {
+    list-style-type: upper-latin;
+    list-style-position: outside; /* set inside to show content on marker */
+    text-align: center;
+    
+}
+
+li {
+    color: red;
+    line-height: 1.5em;
+
+
+}
+
+ul li:nth-child(odd){
+    color: dodgerblue
+    
+
+}
+ ul ::marker{
+    color: red;
+    font-family: fantasy;
+    font-size: 1.2em;
+    content: "$5 usd >>";
+ }
