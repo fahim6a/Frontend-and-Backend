@@ -1,0 +1,37 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.column{
+    column-count: 4;
+    column-width: 250px;
+    column-gap: 1rem;
+    column-rule: 0.1rem solid #999;
+}
+
+.column p {
+    margin-top: 1.5rem;
+}
+
+.column h2{
+    margin-top: 0;
+    background-color: black;
+    color: whitesmoke;
+    padding: 0.5rem;
+    text-align: center;
+    break-inside: avoid;
+}
+
+.qoute{
+    margin-top: 2rem;
+    text-align: center;
+    color: whitesmoke;
+    background-color: black;
+    padding: 1rem;
+    font-size: 3rem;
+    column-span: all;
+
+}
+
+.nowrap {
+    white-space: nowrap;
+}
